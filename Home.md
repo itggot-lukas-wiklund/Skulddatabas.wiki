@@ -1,1 +1,1 @@
-Welcome to the Skulddatabas wiki!
+Välkommen till Skulddatabasens wiki!
