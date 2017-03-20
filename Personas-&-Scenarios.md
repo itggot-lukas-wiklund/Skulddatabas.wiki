@@ -6,7 +6,7 @@ Patrik är en ensamstående man ifrån Biskopsgården, Göteborg som lever på s
 Carl är en investerare som ser en chans att tjäna pengar på Skulddatabasen. Han lägger in en summa pengar på tjänsten som han lånar ut med en liten räntesats.
 
 ## Scenarios
-### Låna 1000 kr
+### Låna pengar
 Målet är att låna 1000 kr.
 
 ### Lägg in pengar för utlåning
