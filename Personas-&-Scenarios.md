@@ -15,5 +15,5 @@ Målet är att låna 1000 kr.
 ### Lägg in pengar för utlåning
 Målet är att lägga in 10.000 kr för utlåning med en räntesats på 5% per år.
 
-## Ändra lösenord
+### Ändra lösenord
 Målet är att byta lösenord på ditt redan existerande konto.
