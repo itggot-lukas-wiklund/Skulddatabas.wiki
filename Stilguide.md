@@ -1,6 +1,6 @@
 # Knappar
 Gemensamt hos alla knappar är att de ska se ut på följande sett:
-+ Vit bakgrundsfärg (#FFFFFF).
++ Vit (#FFFFFF) bakgrundsfärg.
 + En ram på en pixel i färgen #95989A.
 + Svart (#000000) teckenfärg.
 ## Vanlig knapp
@@ -22,7 +22,7 @@ Gemensamt hos alla knappar är att de ska se ut på följande sett:
 + Teckenstorlek på 18 pixlar.
 # Textfält
 Gemensamt hos alla knappar är att de ska se ut på följande sett:
-+ Vit bakgrundsfärg (#FFFFFF).
++ Vit (#FFFFFF) bakgrundsfärg.
 + En ram på en pixel i färgen #95989A.
 + Svart (#000000) teckenfärg.
 + En padding på 32 pixlar på både vänster och höger sida.
